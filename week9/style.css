@@ -1,0 +1,38 @@
+:root {
+  --yesil: #1f4d3a;
+  --yesil-koyu: #14352a;
+  --turuncu: #e8833a;
+  --krem: #fbf6ec;
+}
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 70px; }
+body { background-color: var(--krem); color: #22312a; }
+
+.urun-bar { background-color: var(--yesil-koyu); }
+.urun-bar .nav-link { color: #e8e2d2; }
+.urun-bar .nav-link:hover { color: var(--turuncu); }
+.urun-bar .navbar-brand { color: #fff; }
+
+.btn-turuncu { background-color: var(--turuncu); border-color: var(--turuncu); color: #14352a; font-weight: 600; }
+.btn-turuncu:hover { background-color: #d4722b; border-color: #d4722b; color: #14352a; }
+.btn-yesil { background-color: var(--yesil); border-color: var(--yesil); color: #fff; }
+.btn-yesil:hover { background-color: var(--yesil-koyu); color: #fff; }
+.btn-cizgi { border-color: var(--yesil); color: var(--yesil); }
+.btn-cizgi:hover { background-color: var(--yesil); color: #fff; }
+
+.slide { height: 70vh; min-height: 380px; }
+.slide-1 { background: linear-gradient(135deg, #14352a, #1f4d3a); }
+.slide-2 { background: linear-gradient(135deg, #1f4d3a, #3d7a5c); }
+.slide-3 { background: linear-gradient(135deg, #b85f1c, #e8833a); }
+.carousel-caption { bottom: 20%; }
+
+.ikon-daire { flex: 0 0 56px; width: 56px; height: 56px; border-radius: 50%; background-color: #fde9d6; color: var(--turuncu); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; }
+.alan-krem { background-color: #f3ead7; }
+
+.paket { border: 1px solid #ddd2bb; }
+.paket-secili { border: 2px solid var(--turuncu); }
+.paket .card-header { background-color: var(--yesil); color: #fff; }
+
+.table thead { background-color: var(--yesil); }
+.accordion-button:not(.collapsed) { background-color: #fde9d6; color: var(--yesil-koyu); }
+.urun-alt { background-color: var(--yesil-koyu); }

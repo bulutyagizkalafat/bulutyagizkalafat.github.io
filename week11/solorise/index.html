@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOLO RISE | From the Fall to the Rise</title>
+<meta name="description" content="Solo Rise: Android için ücretsiz ve reklamsız, anime tarzı piksel sanat aksiyon RPG. Portallar açıldı, Ryo yükseliyor.">
+<meta property="og:title" content="SOLO RISE | From the Fall to the Rise">
+<meta property="og:description" content="Anime tarzı piksel sanat aksiyon RPG. Android, ücretsiz, reklamsız. Çok yakında Google Play'de.">
+<meta property="og:image" content="img/bulut.jpg">
+<meta name="theme-color" content="#08121f">
+<link rel="icon" href="img/chars/ryo_male_south.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="portal-intro" id="portalIntro" aria-hidden="true"><div class="portal-ring"></div></div>
+
+<a class="skip" href="#hikaye">İçeriğe geç</a>
+
+<nav class="navbar navbar-expand-lg fixed-top nav-solo" id="nav">
+  <div class="container">
+    <a class="navbar-brand logo-mini" href="#hero" aria-label="Solo Rise ana sayfa"><span class="l-solo">SOLO</span> <span class="l-rise">RISE</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#hikaye" data-en="Story">Hikâye</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ozellikler" data-en="Features">Özellikler</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sehirler" data-en="Cities">Şehirler</a></li>
+        <li class="nav-item"><a class="nav-link" href="#dunyalar" data-en="Worlds">Dünyalar</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kartlar" data-en="Cards &amp; Skills">Kartlar ve Beceriler</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeri" data-en="Gallery">Galeri</a></li>
+        <li class="nav-item ms-lg-2">
+          <div class="lang" role="group" aria-label="Dil / Language">
+            <button type="button" class="lang-btn active" data-lang="tr">TR</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Rütbe göstergesi: sayfayı indikçe G'den S'ye yükselir -->
+<div class="rank" id="rank" role="img" aria-label="Rütbe göstergesi">
+  <div class="rank-ring" id="rankRing"><span id="rankLetter">G</span></div>
+  <small class="rank-cap" data-en="Rank">Rütbe</small>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="hero">
+  <canvas class="hero-fx" id="heroFx" aria-hidden="true"></canvas>
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-flash" id="heroFlash" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="row">
+      <div class="col-lg-7 col-xl-6">
+        <span class="badge-free"><span data-en="Free">Ücretsiz</span> · <span data-en="No ads">Reklamsız</span></span>
+        <h1 class="logo" aria-label="Solo Rise"><span class="l-solo">SOLO</span> <span class="l-rise">RISE</span></h1>
+        <div class="logo-line" aria-hidden="true"><i></i><b></b><i class="amber"></i></div>
+        <p class="tagline">From the Fall to the Rise</p>
+        <p class="lead-tr" data-en="Portals have opened across the world. Ryo, the lowest-ranked hunter, steps through them to take care of his little sister, and starts rising with a power no one can measure.">Dünyaya portallar açıldı. En alt rütbedeki avcı Ryo, kardeşine bakabilmek için kapılara girer ve kimsenin ölçemediği bir güçle yükselmeye başlar.</p>
+        <div class="d-flex flex-wrap gap-3 align-items-center mt-4">
+          <span class="btn-play" role="note">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 2.5v19l17-9.5z" fill="currentColor"/></svg>
+            <span><small data-en="Google Play">Google Play</small><b data-en="Coming soon">Çok yakında</b></span>
+          </span>
+          <a href="#hikaye" class="btn-ghost" data-en="Read the story">Hikâyeyi oku</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#hikaye" class="scroll-cue" aria-label="Aşağı kaydır"><span></span></a>
+</header>
+
+<!-- Canavar bandı: portalın ardında bekleyenler -->
+<div class="belt" aria-hidden="true">
+  <div class="belt-row" id="beltA"></div>
+  <div class="belt-row rev" id="beltB"></div>
+</div>
+
+<main>
+
+<!-- HİKÂYE -->
+<section class="sec" id="hikaye">
+  <div class="container">
+    <div class="row g-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 order-lg-2">
+        <h2 class="sec-title" data-en="The story">Hikâye</h2>
+        <p data-en="An alien invasion opened portals all over Earth. Each portal leads to a different world: sunken metros, neon cities, glaciers, volcanoes, pharaoh tombs. Everyone who turns 17 is measured by a device, and their rank never changes for life.">Uzaylı bir istila, Dünya'nın her yerinde portallar açtı. Her portal başka bir dünyaya açılıyor: batık metrolar, neon şehirler, buzullar, volkanlar, firavun mezarları. 17 yaşına gelen herkes bir cihazla ölçülür ve rütbesi ömür boyu değişmez.</p>
+        <p data-en="Ryo starts at the very bottom, at rank G. He has no parents. To support his little brother or sister he collects crystals and loot from the portals. In his first dungeon a black aura touches him: a second energy humanity cannot measure. His rank is no longer fixed.">Ryo en alttan, <strong>G rütbesinden</strong> başlar. Annesi ve babası yok; küçük kardeşini geçindirmek için portallardan kristal ve ganimet toplar. İlk zindanda ona siyah bir aura dokunur. Bu, insanlığın ölçemediği ikinci bir enerjidir. Artık rütbesi sabit değil.</p>
+        <p class="story-end" data-en="Behind the portals are empires, and a king whose existence nobody knows of.">Portalların ardında imparatorluklar ve onları yöneten, varlığından kimsenin haberi olmayan bir kral var.</p>
+      </div>
+      <div class="col-lg-6 order-lg-1">
+        <div class="ryo-stage">
+          <img class="px ryo" id="ryo" src="img/chars/ryo_male_south.png" alt="Ryo, oyunun kahramanı" width="384" height="384">
+          <div class="ryo-switch" role="group" aria-label="Kahraman seç">
+            <button type="button" class="active" data-ryo="male" data-en="Hero (male)">Erkek kahraman</button>
+            <button type="button" data-ryo="female" data-en="Hero (female)">Kız kahraman</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sinematik sahneler: gerçekten bir sıra, o yüzden numaralı -->
+    <div class="cine mt-5" id="cine">
+      <div class="cine-view">
+        <img class="px" id="cineImg" src="img/cine/c01_assessment.webp" alt="Hikâye sahnesi" width="1280" height="704">
+        <div class="cine-cap"><span id="cineNo">1</span><b id="cineTitle">Ölçüm</b></div>
+      </div>
+      <div class="cine-strip" id="cineStrip" role="tablist" aria-label="Hikâye sahneleri"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ÖZELLİKLER -->
+<section class="sec sec-dark" id="ozellikler">
+  <div class="container">
+    <h2 class="sec-title" data-en="What you play">Oyunda neler var</h2>
+    <p class="sec-sub" data-en="Real-time combat, dungeons and a city life to come home to." >Gerçek zamanlı dövüş, zindanlar ve dönüp geleceğin bir şehir hayatı.</p>
+    <div class="row g-4 mt-1">
+      <div class="col-md-6 col-xl-4"><article class="feat"><div class="feat-img"><img class="px" loading="lazy" src="img/thumbs/02_istanbul_bogaz.webp" alt="İstanbul Boğaz" width="640" height="288"></div><h3 data-en="5 real cities">5 gerçek şehir</h3><p data-en="Istanbul, Tokyo, Cairo, London, New York. Each has its own streets, landmarks, people and quests: the Bosphorus, Sakura Park, the Nile, the Thames.">İstanbul, Tokyo, Kahire, Londra, New York. Her birinin kendi sokakları, simgeleri, halkı ve görevleri var: Boğaz, Sakura Park, Nil kıyısı, Thames.</p></article></div>
+      <div class="col-md-6 col-xl-4"><article class="feat"><div class="feat-img"><img class="px" loading="lazy" src="img/thumbs/11_portal_gecisi.webp" alt="Portal geçişi" width="640" height="288"></div><h3 data-en="10 portal worlds">10 portal dünyası</h3><p data-en="Every world has its own biome, its own rule and its own creatures.">Her dünyanın kendi biyomu, kendi kuralı ve kendi yaratıkları var.</p></article></div>
+      <div class="col-md-6 col-xl-4"><article class="feat"><div class="feat-img"><img class="px" loading="lazy" src="img/thumbs/07_zindan_volkan.webp" alt="Volkan zindanı" width="640" height="288"></div><h3 data-en="Fluid real-time combat">Akıcı gerçek zamanlı dövüş</h3><p data-en="Combos, critical hits, overdrive rage, dashes and spells. A defeated creature shatters into pieces.">Kombolar, kritik vuruşlar, öfke modu (overdrive), atılma ve büyüler. Yenilen yaratık parçalara ayrılarak dağılır.</p></article></div>
+      <div class="col-md-6 col-xl-4"><article class="feat"><div class="feat-img"><img class="px" loading="lazy" src="img/thumbs/13_kutsama_kartlari.webp" alt="Kutsama kartları" width="640" height="288"></div><h3 data-en="Blessing cards">Kutsama kartları</h3><p data-en="Pick 1 of 3 cards in every dungeon. 18 cards and hidden pair synergies.">Her zindanda 3 karttan birini seç. 18 kart ve gizli ikili sinerjiler var.</p></article></div>
+      <div class="col-md-6 col-xl-4"><article class="feat"><div class="feat-img"><img class="px" loading="lazy" src="img/thumbs/15_silah_ruhu.webp" alt="Silah ruhu" width="640" height="288"></div><h3 data-en="Weapon Spirit">Silah Ruhu</h3><p data-en="Defeated bosses sometimes drop a Spirit Core. Forge it into your weapon at the blacksmith and a spirit orb circles you and fights beside you.">Yenilen boss bazen Ruh Çekirdeği bırakır. Onu demircide silahına işle; çevrende dönen bir ruh küresi seninle savaşır.</p></article></div>
+      <div class="col-md-6 col-xl-4"><article class="feat"><div class="feat-img"><img class="px" loading="lazy" src="img/thumbs/16_balikcilik.webp" alt="Balıkçılık" width="640" height="288"></div><h3 data-en="City life">Şehir hayatı</h3><p data-en="Fish, eat, dress up, pet animals, found a guild, befriend neighbours and find hidden quests.">Balık tut, yemek ye, kıyafet giy, evcil hayvan sev, lonca kur, komşularla dostluk kur, gizli görevleri bul.</p></article></div>
+    </div>
+    <ul class="extras mt-4">
+      <li data-en="Rank system, G to S: get re-measured at the Hunter Bureau to unlock harder gates.">Rütbe sistemi, G'den S'ye: Avcı Bürosu'nda yeniden ölçül, daha zor kapıların kilidini aç.</li>
+      <li data-en="Blacksmith +20: upgrade your weapon and socket runes.">Demirci +20: silahını güçlendir, rün tak.</li>
+      <li data-en="Story Theatre with hand-drawn cinematic scenes.">Hikâye Tiyatrosu ve el çizimi sinematik sahneler.</li>
+      <li data-en="Play as a girl or a boy hero.">Kız ya da erkek kahraman seçimi.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ŞEHİRLER -->
+<section class="sec" id="sehirler">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3">
+      <div>
+        <h2 class="sec-title" data-en="5 cities">5 şehir</h2>
+        <p class="sec-sub mb-0" data-en="Drag, swipe or use the arrows." >Sürükle, kaydır ya da okları kullan.</p>
+      </div>
+      <div class="arrows"><button type="button" id="cityPrev" aria-label="Önceki şehir">&#9664;</button><button type="button" id="cityNext" aria-label="Sonraki şehir">&#9654;</button></div>
+    </div>
+  </div>
+  <div class="city-rail" id="cityRail" tabindex="0" aria-label="Şehirler"></div>
+</section>
+
+<!-- DÜNYALAR -->
+<section class="sec sec-dark" id="dunyalar">
+  <div class="container">
+    <h2 class="sec-title" data-en="10 worlds and their monsters">10 dünya ve canavarları</h2>
+    <p class="sec-sub" data-en="Sunken Metro, Neon, Frozen Glacier, Enchanted Forest, Volcano Caldera, Pharaoh Tomb, Crypt, Crimson Moon, Clock Tower and more." >Batık Metro, Neon, Donmuş Buzul, Büyülü Orman, Volkan Kalderası, Firavun Mezarı, Kripta, Kızıl Ay, Saat Kulesi ve daha fazlası.</p>
+
+    <div class="tabs" id="worldTabs" role="tablist"></div>
+    <div class="world-view"><img class="px" id="worldImg" src="img/shots/07_zindan_volkan.webp" alt="Zindan ekran görüntüsü" width="1600" height="720"></div>
+
+    <h3 class="h-sub" data-en="Dungeon creatures">Zindan yaratıkları</h3>
+    <div class="bestiary" id="mobGrid"></div>
+
+    <h3 class="h-sub boss-h" data-en="Bosses">Bosslar</h3>
+    <div class="bestiary bosses" id="bossGrid"></div>
+  </div>
+</section>
+
+<!-- KARTLAR VE BECERİLER -->
+<section class="sec" id="kartlar">
+  <div class="container">
+    <h2 class="sec-title" data-en="Blessing cards">Kutsama kartları</h2>
+    <p class="sec-sub" data-en="You pick 1 of 3 after every dungeon. Known hidden pair synergies: Chain Lightning, Blood Pact, Glass Cannon, Execution, Time Slow." >Her zindanda 3 karttan birini seçersin. Bilinen gizli ikili sinerjiler: Zincir Şimşek, Kan Paktı, Cam Top, İnfaz, Zaman Yavaşlatma.</p>
+    <div class="cards-grid" id="cardGrid"></div>
+
+    <h2 class="sec-title mt-6" data-en="10 skill trees">10 beceri ağacı</h2>
+    <p class="sec-sub" data-en="417 skills in total." >Toplam 417 beceri.</p>
+    <div class="skills" id="skillGrid"></div>
+  </div>
+</section>
+
+<!-- SAYILAR -->
+<section class="sec sec-numbers" id="sayilar">
+  <div class="container">
+    <h2 class="sec-title" data-en="Solo Rise in numbers">Sayılarla Solo Rise</h2>
+    <div class="row g-3 mt-2" id="counters">
+      <div class="col-6 col-md-4 col-xl"><div class="num"><b data-count="5">0</b><span data-en="real cities">gerçek şehir</span></div></div>
+      <div class="col-6 col-md-4 col-xl"><div class="num"><b data-count="10">0</b><span data-en="portal worlds">portal dünyası</span></div></div>
+      <div class="col-6 col-md-4 col-xl"><div class="num"><b data-count="192">0</b><span data-en="bosses">boss</span></div></div>
+      <div class="col-6 col-md-4 col-xl"><div class="num"><b data-count="960">0</b><span data-en="items">eşya</span></div></div>
+      <div class="col-6 col-md-4 col-xl"><div class="num"><b data-count="417">0</b><span data-en="skills">beceri</span></div></div>
+      <div class="col-12 col-md-4 col-xl"><div class="num num-free"><b>0 ₺</b><span data-en="no purchases, no ads">satın alma yok, reklam yok</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERİ -->
+<section class="sec" id="galeri">
+  <div class="container">
+    <h2 class="sec-title" data-en="Gallery">Galeri</h2>
+    <p class="sec-sub" data-en="Real frames from the game. Click to enlarge, use the arrow keys to browse." >Oyundan gerçek kareler. Büyütmek için tıkla, gezmek için ok tuşlarını kullan.</p>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<!-- GELİŞTİRİCİ -->
+<section class="sec sec-dark" id="gelistirici">
+  <div class="container">
+    <div class="dev">
+      <div class="dev-photo" id="devPhoto">
+        <img src="img/bulut.jpg" alt="Bulut Yağız Kalafat" width="320" height="320" onerror="this.parentNode.classList.add('no-photo');this.remove();">
+        <span class="dev-initials" aria-hidden="true">BY</span>
+      </div>
+      <div>
+        <h2 class="sec-title mb-2" data-en="The developer">Geliştirici</h2>
+        <p class="dev-name">Bulut Yağız Kalafat</p>
+        <p data-en="I make Solo Rise on my own. I study Computer Programming at Söğüt Vocational School in Bilecik and live in Bodrum. This site is my Week 11 project for the Web Design and Programming course.">Solo Rise'ı tek başıma yapıyorum. Bilecik'teki Söğüt Meslek Yüksekokulu'nda Bilgisayar Programcılığı okuyorum, Bodrum'da yaşıyorum. Bu site, Web Tasarımı ve Programlama dersinin 11. hafta projesi.</p>
+        <div class="d-flex flex-wrap gap-3 mt-3">
+          <a class="btn-ghost" href="mailto:bulutyagizkalafatt@gmail.com">bulutyagizkalafatt@gmail.com</a>
+          <a class="btn-ghost" href="../../index.html" data-en="All my projects">Tüm projelerim</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6">
+        <p class="foot-big"><span class="l-solo">SOLO</span> <span class="l-rise">RISE</span></p>
+        <p class="mb-0" data-en="Coming soon on Google Play. Free, no ads.">Çok yakında Google Play'de. Ücretsiz, reklamsız.</p>
+      </div>
+      <div class="col-lg-6">
+        <form class="notify" id="notify" novalidate>
+          <label for="mail" class="visually-hidden">E-posta</label>
+          <input type="email" id="mail" placeholder="e-posta adresin" data-en-ph="your e-mail address" autocomplete="off">
+          <button type="submit" data-en="Notify me">Beni haberdar et</button>
+          <p class="notify-msg" id="notifyMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+    <p class="copy" data-en="&copy; 2026 Bulut Yağız Kalafat. All rights reserved. Solo Rise is an Android game in development.">&copy; 2026 Bulut Yağız Kalafat. Tüm hakları saklıdır. Solo Rise, geliştirilmekte olan bir Android oyunudur.</p>
+  </div>
+</footer>
+
+<div class="toast-rank" id="toastRank" aria-live="polite"></div>
+<div class="flash-ring" id="flashRing" aria-hidden="true"></div>
+
+<!-- Işık kutusu -->
+<div class="lb" id="lb" hidden>
+  <button type="button" class="lb-x" id="lbClose" aria-label="Kapat">&times;</button>
+  <button type="button" class="lb-n lb-prev" id="lbPrev" aria-label="Önceki">&#9664;</button>
+  <img class="px" id="lbImg" src="" alt="">
+  <button type="button" class="lb-n lb-next" id="lbNext" aria-label="Sonraki">&#9654;</button>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
