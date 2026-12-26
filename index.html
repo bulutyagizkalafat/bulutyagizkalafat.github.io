@@ -39,8 +39,8 @@
       </div>
       <div class="col-lg-5">
         <div class="panel-yesil">
-          <div class="satir"><div class="sayi">26</div>sayfa</div>
-          <div class="satir"><div class="sayi">Hafta 2 → 12</div>her hafta bir önceki üstüne</div>
+          <div class="satir"><div class="sayi">30</div>sayfa</div>
+          <div class="satir"><div class="sayi">Hafta 2 → 13</div>her hafta bir önceki üstüne</div>
           <div class="satir"><div class="sayi">HTML · CSS · Bootstrap · jQuery</div>kullandığım teknolojiler</div>
         </div>
       </div>
@@ -236,6 +236,29 @@
           </a>
         </div>
       </div>
+      <div class="hafta-blok" data-grup="jquery">
+        <div class="hafta-etiket">Hafta 13</div>
+        <h3 class="h4 mb-1">jQuery uygulamaları</h3>
+        <p class="text-body-secondary mb-3">Özel gün sitesi ile ayarlı, süreli ve en yüksek puanı saklayan bilgi yarışmaları.</p>
+        <div class="list-group shadow-sm">
+          <a href="week13/hurmali-cevizli-ekmek/index.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3">
+            <span><span class="fw-semibold d-block">Hurmalı Cevizli Ekmek Günü</span><small class="text-body-secondary">22 Aralık için özel gün sitesi: tarif, dilim tasarlama, Hurma Yağmuru oyunu, bilgi testi ve kutlama duvarı. jQuery ve GSAP ile.</small></span>
+            <span class="badge hafta-rozet rounded-pill">Hafta 13</span>
+          </a>
+          <a href="week13/bilgi-yarismasi/index.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3">
+            <span><span class="fw-semibold d-block">Web Bilgi Yarışması</span><small class="text-body-secondary">On soru, şık karıştırma, geri sayım ve en yüksek puan.</small></span>
+            <span class="badge hafta-rozet rounded-pill">Hafta 13</span>
+          </a>
+          <a href="week13/soru-dosyadan/index.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3">
+            <span><span class="fw-semibold d-block">Soruları Dosyadan Okuyan Yarışma</span><small class="text-body-secondary">Ek görev 1: sorular sorular.json dosyasından okunur.</small></span>
+            <span class="badge hafta-rozet rounded-pill">Hafta 13</span>
+          </a>
+          <a href="week13/dosyadan-yukleme/index.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3">
+            <span><span class="fw-semibold d-block">Dosyadan Soru Yükleme</span><small class="text-body-secondary">Not Defteri ile yazılan soru dosyasını seçip yarışmayı başlat.</small></span>
+            <span class="badge hafta-rozet rounded-pill">Hafta 13</span>
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -299,7 +322,7 @@
       var gorunen = 0;
       b.querySelectorAll('.list-group-item').forEach(function (a) {
         var uyar = grupUyar && (kelime === '' || turkce(a.textContent).indexOf(kelime) > -1 || turkce(b.querySelector('.hafta-etiket').textContent + ' ' + b.querySelector('h3').textContent).indexOf(kelime) > -1);
-        a.style.display = uyar ? '' : 'none';
+        a.classList.toggle('d-none', !uyar);
         if (uyar) gorunen++;
       });
       b.style.display = gorunen ? '' : 'none';

@@ -1,0 +1,17 @@
+Sayfaya davranış kazandıran dil hangisidir?
+HTML
+CSS
+*JavaScript
+SQL
+
+Sayfanın yapısını oluşturan dil hangisidir?
+CSS
+JavaScript
+jQuery
+*HTML
+
+Renk, boyut ve yerleşimi belirleyen dil hangisidir?
+HTML
+*CSS
+JavaScript
+Bootstrap

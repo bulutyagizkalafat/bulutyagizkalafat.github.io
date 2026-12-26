@@ -1,0 +1,52 @@
+[
+  {
+    "soru": "Sayfaya davranış kazandıran dil hangisidir?",
+    "siklar": ["HTML", "CSS", "JavaScript", "SQL"],
+    "dogru": "JavaScript"
+  },
+  {
+    "soru": "Sayfanın yapısını (başlık, liste, düğme) oluşturan dil hangisidir?",
+    "siklar": ["CSS", "JavaScript", "jQuery", "HTML"],
+    "dogru": "HTML"
+  },
+  {
+    "soru": "Renk, boyut ve yerleşimi belirleyen dil hangisidir?",
+    "siklar": ["HTML", "CSS", "JavaScript", "Bootstrap"],
+    "dogru": "CSS"
+  },
+  {
+    "soru": "Telefonda sayfanın cihazın gerçek genişliğiyle çizilmesi için hangi etiket gerekir?",
+    "siklar": ["title etiketi", "link etiketi", "viewport meta etiketi", "script etiketi"],
+    "dogru": "viewport meta etiketi"
+  },
+  {
+    "soru": "Bootstrap'te 768 piksel ve üstü ekranlar için hangi önek kullanılır?",
+    "siklar": ["sm", "md", "lg", "xl"],
+    "dogru": "md"
+  },
+  {
+    "soru": "Ekran genişliği en az 600 piksel olduğunda çalışan CSS koşulu hangisidir?",
+    "siklar": ["@media (max-width: 600px)", "@media (min-width: 600px)", "@screen (600px)", "@width (600px)"],
+    "dogru": "@media (min-width: 600px)"
+  },
+  {
+    "soru": "jQuery ile id değeri adet olan elemanı seçen komut hangisidir?",
+    "siklar": ["$('.adet')", "$('adet')", "$('#adet')", "$('@adet')"],
+    "dogru": "$('#adet')"
+  },
+  {
+    "soru": "jQuery'de bir elemanın yazısını değiştiren komut hangisidir?",
+    "siklar": [".size()", ".move()", ".paint()", ".text()"],
+    "dogru": ".text()"
+  },
+  {
+    "soru": "Tıklama gibi bir olayı elemana bağlayan jQuery komutu hangisidir?",
+    "siklar": [".at()", ".on()", ".go()", ".run()"],
+    "dogru": ".on()"
+  },
+  {
+    "soru": "Sonradan eklenen elemanlarda olayın çalışması için hangi yöntem kullanılır?",
+    "siklar": ["Zincirleme", "Döngü", "Olay delegasyonu", "Yorum satırı"],
+    "dogru": "Olay delegasyonu"
+  }
+]
