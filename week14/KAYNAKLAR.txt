@@ -1,0 +1,42 @@
+HAFTA 14 — 29 ARALIK'TA TARİH
+
+SAYFALAR
+- index.html: 29 Aralık açılış / konu seçimi
+- pele.html: Pelé'nin hayatı ve futbol mirası
+- teksas.html: Teksas'ın ABD'nin 28. eyaleti oluşu
+- style.css: ortak, duyarlı tasarım
+
+BİLGİ KAYNAKLARI
+PELÉ
+- FIFA — Pelé'nin üç Dünya Kupası rekoru:
+  https://www.fifa.com/en/tournaments/mens/worldcup/articles/pele-three-world-cup-titles-only-player
+- FIFA — In memoriam: Pelé:
+  https://publications.fifa.com/en/annual-report-2022/in-memoriam-2022/
+- International Olympic Committee:
+  https://www.olympics.com/ioc/news/pele-the-king-of-football-dies-at-age-82
+
+TEKSAS
+- U.S. Senate — Texas Timeline:
+  https://www.senate.gov/states/TX/timeline.htm
+- Texas State Library — Annexation Process:
+  https://www.tsl.texas.gov/ref/abouttx/annexation/timeline.html
+- Texas State Library — 29 Aralık 1845 tarihli kabul kararı (birincil belge):
+  https://www.tsl.texas.gov/ref/abouttx/annexation/dec1845.html
+- U.S. Department of State — Texas:
+  https://history.state.gov/countries/texas
+- Texas Legislative Reference Library:
+  https://www.lrl.texas.gov/legis/texaslawtimeline.cfm
+
+GÖRSEL KAYNAKLARI
+- Pelé 1970 zafer fotoğrafı (El Gráfico / Associated Press dağıtımı; Commons kaydında kamu malı):
+  https://commons.wikimedia.org/wiki/File:Pele_celebrating_1970.jpg
+- Brezilya millî takımı 1970 (El Gráfico; Commons kaydında kamu malı):
+  https://commons.wikimedia.org/wiki/File:Brazil_national_team_1970.jpg
+- Alamo, Teksas (Tim Pearce; Creative Commons Attribution 2.0):
+  https://commons.wikimedia.org/wiki/File:Alamo_Texas.jpg
+  Lisans: https://creativecommons.org/licenses/by/2.0/
+- Austin Eyalet Meclisi binası, 1906 kartpostalı (University of Houston Libraries; kamu malı; “Courtesy of Special Collections, University of Houston Libraries”):
+  https://commons.wikimedia.org/wiki/File:State_Capitol,_Austin,_Texas.jpg
+
+NOT
+Görseller Wikimedia Commons'ın doğrudan dosya adreslerinden yüklenmektedir. Sayfaların tüm içerik ve tasarımları yerel HTML/CSS dosyalarıdır; görsellerin görüntülenmesi için internet bağlantısı gerekir.

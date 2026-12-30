@@ -44,6 +44,3 @@ main { padding: 2rem 0; }
 
 .detay-dugme { margin-left: 0.5rem; padding: 0.4rem 1rem; border: 2px solid #c8a27a; border-radius: 6px; background: #fff; cursor: pointer; }
 .detay { display: none; margin: 0.75rem 0 0; color: #6b5a4a; }
-
-.son { font-size: 0.9rem; color: #e8d9c8; }
-.kargo { display: none; padding: 0.15rem 0.6rem; border-radius: 12px; background: #c8a27a; color: #2b2118; font-size: 0.85rem; font-weight: 600; }

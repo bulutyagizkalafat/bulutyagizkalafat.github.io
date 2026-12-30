@@ -1,19 +1,23 @@
-# Bulut Yağız Kalafat - Web Tasarımı Ödevleri
+# Web Tasarımının Temelleri: dönem çalışması
 
-Hafta hafta yaptığım HTML, CSS, Bootstrap ve jQuery projeleri.
-Ana sayfa: `index.html`
+Hazırlayan: Bulut Yağız Kalafat
+Site adresi: https://bulutyagizkalafat.github.io/
 
-## GitHub Pages'e yükleme
-1. Bu klasörün İÇİNDEKİLERİ deponun köküne yükle (index.html en üstte olmalı).
-2. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
-3. 1-2 dakika sonra adres: https://KULLANICIADI.github.io/DEPOADI/
+Siteyi açmak için `index.html` dosyasına çift tıklamak yeterli.
+Bootstrap ve jQuery internetten yüklendiği için internet bağlantısı gerekir.
+`week13/soru-dosyadan` soruları ayrı bir dosyadan okuduğu için yalnızca site adresinden açıldığında çalışır.
 
-## Klasörler
-- week2-week7, cats: HTML, CSS ve menülü siteler
-- week9, week10: Bootstrap (portfolyo, ürün sayfası, kulüp, kahve köşesi)
-- week11/solorise: Hafta 11 projesi, Solo Rise oyun tanıtım sitesi (Bootstrap + jQuery)
-- week11/uye-kayit: Bootstrap'li üye kayıt formu (doğrulama kurallı)
-- week12: jQuery (kahve sepeti, kategori filtresi, sipariş notları)
-- week13: jQuery (Hurmalı Cevizli Ekmek Günü sitesi ve üç bilgi yarışması)
+| Dosya / klasör | İçindekiler |
+|---|---|
+| `index.html`, `noctrise.css`, `noctrise.js` | Ana sayfa: Noctrise oyununun tanıtımı |
+| `odevler.html`, `style.css` | Hafta hafta bütün ödevlerin listesi |
+| `week2` – `week3` | Terimler, HTML etiketleri, linkler |
+| `week4` – `week5`, `cats` | CSS, seçiciler, kediler sayfası |
+| `week6` – `week7` | Dikey ve yatay menülü site |
+| `week9` | Bootstrap ile ürün tanıtımı |
+| `week10` | Duyarlı tasarım, portfolyo, ürün sayfası, Programlama Kulübü |
+| `week12` | jQuery: sepet, filtre, sipariş notları; üye kayıt formu |
+| `week13` | Bilgi yarışması ve dosyadan soru yükleme |
+| `week14` | 29 Aralık: Teksas ve Pelé |
 
-Bootstrap ve jQuery CDN'den yüklenir, internet gerekir.
+`Tektur` yazı tipinin lisansı `Tektur-OFL.txt`, 14. haftanın kaynakları `week14/KAYNAKLAR.txt` dosyasındadır.

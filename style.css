@@ -27,7 +27,7 @@ body { background-color: var(--krem); color: #22312a; }
 
 /* butonlar */
 .btn-yesil { background-color: var(--yesil); border-color: var(--yesil); color: #fff; }
-.btn-yesil:hover, .btn-yesil.active { background-color: var(--yesil-koyu); border-color: var(--yesil-koyu); color: #fff; }
+.btn-yesil:hover { background-color: var(--yesil-koyu); border-color: var(--yesil-koyu); color: #fff; }
 .btn-turuncu { background-color: var(--turuncu); border-color: var(--turuncu); color: #14352a; font-weight: 600; }
 .btn-turuncu:hover { background-color: #d4722b; border-color: #d4722b; color: #14352a; }
 

@@ -37,6 +37,3 @@ main { padding: 2rem 0; }
   .ust .kap { flex-direction: row; justify-content: space-between; }
   .kartlar { grid-template-columns: repeat(3, 1fr); }
 }
-
-.son { font-size: 0.9rem; color: #e8d9c8; }
-.kargo { display: none; padding: 0.15rem 0.6rem; border-radius: 12px; background: #c8a27a; color: #2b2118; font-size: 0.85rem; font-weight: 600; }
